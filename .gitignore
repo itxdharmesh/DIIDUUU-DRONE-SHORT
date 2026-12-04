@@ -1,0 +1,14 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Private portrait inputs: add images locally, do not publish them by accident
+did.jpeg
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+
